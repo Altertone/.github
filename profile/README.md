@@ -1,7 +1,5 @@
 # Altertone
 
-> **We stand with Palestinians. Free Palestine 🇵🇸**
->
 > **Altertone’s projects are no longer maintained** because of Spotify’s involvement with Israel. No further updates, bug fixes or support are planned.
 
 **A personal collection of Spicetify themes and extensions.**
