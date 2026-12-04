@@ -1,5 +1,10 @@
 # Altertone
 
+> [!IMPORTANT]
+> **Free Palestine 🇵🇸**
+>
+> **Altertone’s projects are no longer maintained** because of Spotify’s involvement with Israel. No further updates, bug fixes or support are planned.
+
 **A personal collection of Spicetify themes and extensions.**
 
 Altertone explores a more considered Spotify desktop experience through thoughtful interface design, useful listening tools, and small details that make everyday use better.
@@ -46,7 +51,7 @@ Adds useful quality-of-life controls, including per-track synchronization adjust
 
 ## About the collection
 
-Altertone is an independent, personal project collection. Each project is developed and maintained in its own repository, with its own documentation and release history.
+Altertone is an independent, personal project collection. Each project lives in its own repository, with its own documentation and release history.
 
 All projects are built for the Spotify desktop experience using [Spicetify](https://spicetify.app/).
 
